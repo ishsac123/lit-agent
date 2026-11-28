@@ -1,0 +1,21 @@
+{"t": "2026-11-28T18:24:55", "cmd": "feed", "args": {"cmd": "feed", "since": "2026-11-20", "until": "2026-11-26", "tier": "all"}, "n_results": 130}
+{"t": "2026-11-28T18:25:02", "cmd": "nber", "args": {"cmd": "nber", "since": "2026-11-20", "until": "2026-11-26"}, "n_results": 0}
+{"t": "2026-11-28T18:26:33", "cmd": "feed", "args": {"cmd": "feed", "since": "2026-11-20", "until": "2026-11-26", "tier": "all"}, "n_results": 130}
+{"t": "2026-11-28T18:26:34", "cmd": "search", "args": {"cmd": "search", "since": "2026-11-20", "until": "2026-11-26", "query": "county partisan health", "n": 15}, "n_results": 11}
+{"t": "2026-11-28T18:26:34", "cmd": "search", "args": {"cmd": "search", "since": "2026-11-20", "until": "2026-11-26", "query": "maternal mortality county", "n": 15}, "n_results": 15}
+{"t": "2026-11-28T18:26:35", "cmd": "search", "args": {"cmd": "search", "since": "2026-11-20", "until": "2026-11-26", "query": "rural hospital", "n": 15}, "n_results": 15}
+{"t": "2026-11-28T18:26:35", "cmd": "search", "args": {"cmd": "search", "since": "2026-11-20", "until": "2026-11-26", "query": "private equity hospital", "n": 15}, "n_results": 15}
+{"t": "2026-11-28T18:26:35", "cmd": "search", "args": {"cmd": "search", "since": "2026-11-20", "until": "2026-11-26", "query": "vaccine hesitancy religious", "n": 15}, "n_results": 14}
+{"t": "2026-11-28T18:26:57", "cmd": "abstract", "args": {"cmd": "abstract", "doi": "10.1016/j.vaccine.2026.129385"}, "n_results": 1}
+{"t": "2026-11-28T18:26:58", "cmd": "abstract", "args": {"cmd": "abstract", "doi": "10.1016/j.jhealeco.2026.103198"}, "n_results": 1}
+{"t": "2026-11-28T18:26:58", "cmd": "abstract", "args": {"cmd": "abstract", "doi": "10.15585/mmwr.mm7546a1"}, "n_results": 1}
+{"t": "2026-11-28T18:26:58", "cmd": "abstract", "args": {"cmd": "abstract", "doi": "10.1093/jamia/ocag202"}, "n_results": 1}
+{"t": "2026-11-28T18:26:59", "cmd": "abstract", "args": {"cmd": "abstract", "doi": "10.1017/s1744133126100796"}, "n_results": 1}
+{"t": "2026-11-28T18:27:18", "cmd": "search", "args": {"cmd": "search", "since": "2026-11-13", "until": "2026-11-26", "query": "\"obstetric unit\" closure", "n": 10}, "n_results": 1}
+{"t": "2026-11-28T18:27:37", "cmd": "log", "args": {"cmd": "log", "file": "/tmp/claude-0/-home-user/35223c2f-fc1f-5faf-b138-43c5c5b20169/scratchpad/decisions.json"}, "n_results": 196}
+{"t": "2026-11-28T18:35:29", "cmd": "fulltext", "args": {"cmd": "fulltext", "doi": "10.1001/jamanetworkopen.2026.46018"}, "n_results": 1}
+{"t": "2026-11-28T18:35:43", "cmd": "fulltext", "args": {"cmd": "fulltext", "doi": "10.1001/jamanetworkopen.2026.45613"}, "n_results": 1}
+{"t": "2026-11-28T18:35:59", "cmd": "fulltext", "args": {"cmd": "fulltext", "doi": "10.1001/jamahealthforum.2026.4427"}, "n_results": 1}
+{"t": "2026-11-28T18:36:23", "cmd": "fulltext", "args": {"cmd": "fulltext", "doi": "10.1001/jamanetworkopen.2026.45634"}, "n_results": 1}
+{"t": "2026-11-28T18:36:25", "cmd": "search", "args": {"cmd": "search", "since": "2026-11-20", "until": "2026-11-26", "query": "rural hospital", "n": 10}, "n_results": 10}
+{"t": "2026-11-28T18:36:37", "cmd": "search", "args": {"cmd": "search", "since": "2026-11-20", "until": "2026-11-26", "query": "maternal mortality", "n": 10}, "n_results": 10}

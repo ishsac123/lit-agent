@@ -1,0 +1,189 @@
+[
+ {
+  "tier": "core",
+  "name": "Health Affairs",
+  "openalex": "S4210185023",
+  "issn": [
+   "0278-2715",
+   "1544-5208",
+   "2694-233X"
+  ]
+ },
+ {
+  "tier": "core",
+  "name": "Milbank Quarterly",
+  "openalex": "S1650206",
+  "issn": [
+   "0887-378X",
+   "1468-0009"
+  ]
+ },
+ {
+  "tier": "core",
+  "name": "Annual Review of Public Health",
+  "openalex": "S113591250",
+  "issn": [
+   "0163-7525",
+   "1545-2093"
+  ]
+ },
+ {
+  "tier": "core",
+  "name": "JAMA Health Forum",
+  "openalex": "S4210223698",
+  "issn": [
+   "2689-0186"
+  ]
+ },
+ {
+  "tier": "core",
+  "name": "Health Services Research",
+  "openalex": "S2228914",
+  "issn": [
+   "0017-9124",
+   "1475-6773"
+  ]
+ },
+ {
+  "tier": "core",
+  "name": "Journal of Health Politics Policy and Law",
+  "openalex": "S192655146",
+  "issn": [
+   "0361-6878",
+   "1527-1927"
+  ]
+ },
+ {
+  "tier": "broad",
+  "name": "Social Science & Medicine",
+  "openalex": "S106822843",
+  "issn": [
+   "0277-9536",
+   "1873-5347"
+  ]
+ },
+ {
+  "tier": "broad",
+  "name": "American Journal of Public Health",
+  "openalex": "S168049282",
+  "issn": [
+   "0090-0036",
+   "0271-4353",
+   "1541-0048",
+   "2330-9687"
+  ]
+ },
+ {
+  "tier": "broad",
+  "name": "JAMA Network Open",
+  "openalex": "S4210217848",
+  "issn": [
+   "2574-3805"
+  ]
+ },
+ {
+  "tier": "broad",
+  "name": "The Journal of Rural Health",
+  "openalex": "S69340840",
+  "issn": [
+   "0890-765X",
+   "1748-0361"
+  ]
+ },
+ {
+  "tier": "broad",
+  "name": "npj Digital Medicine",
+  "openalex": "S4210195431",
+  "issn": [
+   "2398-6352"
+  ]
+ },
+ {
+  "tier": "broad",
+  "name": "NEJM AI",
+  "openalex": "S4389157821",
+  "issn": [
+   "2836-9386"
+  ]
+ },
+ {
+  "tier": "broad",
+  "name": "The Lancet Digital Health",
+  "openalex": "S4210237014",
+  "issn": [
+   "2589-7500"
+  ]
+ },
+ {
+  "tier": "broad",
+  "name": "Health Care Management Review",
+  "openalex": "S160034077",
+  "issn": [
+   "0361-6274",
+   "1550-5030"
+  ]
+ },
+ {
+  "tier": "broad",
+  "name": "Medical Care Research and Review",
+  "openalex": "S106284948",
+  "issn": [
+   "1077-5587",
+   "1552-6801"
+  ]
+ },
+ {
+  "tier": "broad",
+  "name": "Medical Care",
+  "openalex": "S79233773",
+  "issn": [
+   "0025-7079",
+   "1537-1948"
+  ]
+ },
+ {
+  "tier": "broad",
+  "name": "Vaccine",
+  "openalex": "S27359860",
+  "issn": [
+   "0264-410X",
+   "1873-2518"
+  ]
+ },
+ {
+  "tier": "broad",
+  "name": "Journal of Health Economics",
+  "openalex": "S166621295",
+  "issn": [
+   "0167-6296",
+   "1879-1646"
+  ]
+ },
+ {
+  "tier": "broad",
+  "name": "American Journal of Health Economics",
+  "openalex": "S4210173595",
+  "issn": [
+   "2332-3493",
+   "2332-3507"
+  ]
+ },
+ {
+  "tier": "broad",
+  "name": "Journal of Policy Analysis and Management",
+  "openalex": "S25370267",
+  "issn": [
+   "0276-8739",
+   "1520-6688"
+  ]
+ },
+ {
+  "tier": "broad",
+  "name": "Obstetrics and Gynecology",
+  "openalex": "S139838620",
+  "issn": [
+   "0029-7844",
+   "1873-233X"
+  ]
+ }
+]
