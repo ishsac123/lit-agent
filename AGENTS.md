@@ -32,4 +32,8 @@ At most 15 calls beyond the fixed feeds (search + abstract + related + fulltext 
 Invent papers, findings or DOIs; edit research-agenda.md or screening rules without Ishika's approval.
 
 ## Delivery
-After saving briefs/<week>.md, add it to the top of Ishika's Google Doc "Weekly Literature Briefs" (Drive file id 1HZvUYAcRDkrFf_6EONII_jRfZgJAppsTxLBfZJASt-I), directly under the intro paragraph, so the newest week comes first. Never delete earlier weeks.
+After saving briefs/<week>.md, add it to Ishika's Google Doc "Weekly Literature Briefs" (Drive file id 1HZvUYAcRDkrFf_6EONII_jRfZgJAppsTxLBfZJASt-I) as a new tab:
+1. Read the doc to get the current revisionId and tab list.
+2. `addDocumentTab` at index 1 (right after the "About" tab, so the newest week comes first), titled "<Mon D–D, YYYY> · searched <Mon D>", for example "Nov 27–Dec 3, 2026 · searched Dec 4". Use the date the run actually happened for "searched".
+3. Read again, then build the brief in that tab with `insertText` (tabId set) and styles: HEADING_1 title, HEADING_2 sections, HEADING_3 areas, numbered must-reads, DOI links. Guard each write with `requiredRevisionId`.
+4. Never edit or delete earlier week tabs or the About tab. If a tab for the same week already exists, update that tab instead of adding a second one.
