@@ -1,0 +1,16 @@
+{"t": "2026-12-04T17:25:24", "cmd": "feed", "args": {"cmd": "feed", "since": "2026-11-27", "until": "2026-12-03", "tier": "all"}, "n_results": 144}
+{"t": "2026-12-04T17:25:30", "cmd": "nber", "args": {"cmd": "nber", "since": "2026-11-27", "until": "2026-12-03"}, "n_results": 0}
+{"t": "2026-12-04T17:25:39", "cmd": "search", "args": {"cmd": "search", "since": "2026-11-27", "until": "2026-12-03", "query": "political determinants of health", "n": 25}, "n_results": 0}
+{"t": "2026-12-04T17:25:39", "cmd": "search", "args": {"cmd": "search", "since": "2026-11-27", "until": "2026-12-03", "query": "maternity care", "n": 25}, "n_results": 18}
+{"t": "2026-12-04T17:25:40", "cmd": "search", "args": {"cmd": "search", "since": "2026-11-27", "until": "2026-12-03", "query": "rural hospital", "n": 25}, "n_results": 9}
+{"t": "2026-12-04T17:25:40", "cmd": "search", "args": {"cmd": "search", "since": "2026-11-27", "until": "2026-12-03", "query": "private equity", "n": 25}, "n_results": 2}
+{"t": "2026-12-04T17:25:41", "cmd": "search", "args": {"cmd": "search", "since": "2026-11-27", "until": "2026-12-03", "query": "vaccine hesitancy", "n": 25}, "n_results": 20}
+{"t": "2026-12-04T17:26:08", "cmd": "abstract", "args": {"cmd": "abstract", "doi": "10.1016/j.socscimed.2026.120101"}, "n_results": 1}
+{"t": "2026-12-04T17:26:08", "cmd": "abstract", "args": {"cmd": "abstract", "doi": "10.1016/j.landig.2026.101109"}, "n_results": 1}
+{"t": "2026-12-04T17:26:09", "cmd": "abstract", "args": {"cmd": "abstract", "doi": "10.1016/j.socscimed.2026.120073"}, "n_results": 1}
+{"t": "2026-12-04T17:26:09", "cmd": "abstract", "args": {"cmd": "abstract", "doi": "10.1016/j.vaccine.2026.129401"}, "n_results": 1}
+{"t": "2026-12-04T17:26:09", "cmd": "abstract", "args": {"cmd": "abstract", "doi": "10.1111/1475-6773.70192"}, "n_results": 1}
+{"t": "2026-12-04T17:26:10", "cmd": "abstract", "args": {"cmd": "abstract", "doi": "10.1001/jamanetworkopen.2026.47599"}, "n_results": 1}
+{"t": "2026-12-04T17:26:48", "cmd": "fulltext", "args": {"cmd": "fulltext", "doi": "10.1001/jamanetworkopen.2026.46264"}, "n_results": 0}
+{"t": "2026-12-04T17:26:48", "cmd": "search", "args": {"cmd": "search", "since": "2026-11-27", "until": "2026-12-03", "query": "One Big Beautiful Bill", "n": 25}, "n_results": 3}
+{"t": "2026-12-04T17:28:25", "cmd": "log", "args": {"cmd": "log", "file": "/tmp/claude-0/run/log.json"}, "n_results": 194}
