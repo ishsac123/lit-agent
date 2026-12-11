@@ -1,0 +1,15 @@
+{"t": "2026-12-11T17:24:33", "cmd": "feed", "args": {"cmd": "feed", "since": "2026-12-04", "until": "2026-12-10", "tier": "all"}, "n_results": 172}
+{"t": "2026-12-11T17:24:33", "cmd": "nber", "args": {"cmd": "nber", "since": "2026-12-04", "until": "2026-12-10"}, "n_results": 0}
+{"t": "2026-12-11T17:24:38", "cmd": "search", "args": {"cmd": "search", "since": "2026-12-04", "until": "2026-12-10", "query": "abortion ban", "n": 25}, "n_results": 1}
+{"t": "2026-12-11T17:24:39", "cmd": "search", "args": {"cmd": "search", "since": "2026-12-04", "until": "2026-12-10", "query": "Medicaid unwinding", "n": 25}, "n_results": 2}
+{"t": "2026-12-11T17:24:39", "cmd": "search", "args": {"cmd": "search", "since": "2026-12-04", "until": "2026-12-10", "query": "rural hospital", "n": 25}, "n_results": 2}
+{"t": "2026-12-11T17:24:40", "cmd": "search", "args": {"cmd": "search", "since": "2026-12-04", "until": "2026-12-10", "query": "vaccine exemption", "n": 25}, "n_results": 0}
+{"t": "2026-12-11T17:24:41", "cmd": "search", "args": {"cmd": "search", "since": "2026-12-04", "until": "2026-12-10", "query": "faith-based", "n": 25}, "n_results": 25}
+{"t": "2026-12-11T17:24:55", "cmd": "abstract", "args": {"cmd": "abstract", "doi": "10.1377/hlthaff.2026.00948"}, "n_results": 1}
+{"t": "2026-12-11T17:24:56", "cmd": "abstract", "args": {"cmd": "abstract", "doi": "10.1377/hlthaff.2026.00945"}, "n_results": 1}
+{"t": "2026-12-11T17:24:56", "cmd": "abstract", "args": {"cmd": "abstract", "doi": "10.1377/hlthaff.2026.00974"}, "n_results": 1}
+{"t": "2026-12-11T17:25:26", "cmd": "fulltext", "args": {"cmd": "fulltext", "doi": "10.1001/jamahealthforum.2026.4584"}, "n_results": 1}
+{"t": "2026-12-11T17:26:08", "cmd": "fulltext", "args": {"cmd": "fulltext", "doi": "10.1001/jamanetworkopen.2026.47424"}, "n_results": 1}
+{"t": "2026-12-11T17:26:13", "cmd": "search", "args": {"cmd": "search", "since": "2026-12-04", "until": "2026-12-10", "query": "work requirements", "n": 25}, "n_results": 1}
+{"t": "2026-12-11T17:26:59", "cmd": "fulltext", "args": {"cmd": "fulltext", "doi": "10.1001/jamanetworkopen.2026.48346"}, "n_results": 0}
+{"t": "2026-12-11T17:27:46", "cmd": "log", "args": {"cmd": "log", "file": "/tmp/claude-0/run3/log.json"}, "n_results": 199}
