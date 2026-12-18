@@ -1,0 +1,16 @@
+{"t": "2026-12-18T17:24:51", "cmd": "feed", "args": {"cmd": "feed", "since": "2026-12-11", "until": "2026-12-17", "tier": "all"}, "n_results": 178}
+{"t": "2026-12-18T17:24:51", "cmd": "nber", "args": {"cmd": "nber", "since": "2026-12-11", "until": "2026-12-17"}, "n_results": 0}
+{"t": "2026-12-18T17:24:56", "cmd": "search", "args": {"cmd": "search", "since": "2026-12-11", "until": "2026-12-17", "query": "partisan", "n": 25}, "n_results": 25}
+{"t": "2026-12-18T17:24:57", "cmd": "search", "args": {"cmd": "search", "since": "2026-12-11", "until": "2026-12-17", "query": "vaccine hesitancy", "n": 25}, "n_results": 13}
+{"t": "2026-12-18T17:24:57", "cmd": "search", "args": {"cmd": "search", "since": "2026-12-11", "until": "2026-12-17", "query": "rural hospital", "n": 25}, "n_results": 4}
+{"t": "2026-12-18T17:24:57", "cmd": "search", "args": {"cmd": "search", "since": "2026-12-11", "until": "2026-12-17", "query": "maternal mortality", "n": 25}, "n_results": 20}
+{"t": "2026-12-18T17:24:58", "cmd": "search", "args": {"cmd": "search", "since": "2026-12-11", "until": "2026-12-17", "query": "private equity", "n": 25}, "n_results": 4}
+{"t": "2026-12-18T17:25:15", "cmd": "fulltext", "args": {"cmd": "fulltext", "doi": "10.1001/jamahealthforum.2026.4608"}, "n_results": 0}
+{"t": "2026-12-18T17:25:16", "cmd": "fulltext", "args": {"cmd": "fulltext", "doi": "10.1001/jamanetworkopen.2026.49345"}, "n_results": 0}
+{"t": "2026-12-18T17:25:16", "cmd": "abstract", "args": {"cmd": "abstract", "doi": "10.1038/s41746-026-03661-8"}, "n_results": 1}
+{"t": "2026-12-18T17:25:17", "cmd": "abstract", "args": {"cmd": "abstract", "doi": "10.1056/aics2600962"}, "n_results": 1}
+{"t": "2026-12-18T17:25:17", "cmd": "abstract", "args": {"cmd": "abstract", "doi": "10.1097/aog.0000000000006464"}, "n_results": 1}
+{"t": "2026-12-18T17:25:21", "cmd": "abstract", "args": {"cmd": "abstract", "doi": "10.1001/jamahealthforum.2026.4608"}, "n_results": 1}
+{"t": "2026-12-18T17:25:22", "cmd": "abstract", "args": {"cmd": "abstract", "doi": "10.1111/jrh.70252"}, "n_results": 1}
+{"t": "2026-12-18T17:25:22", "cmd": "abstract", "args": {"cmd": "abstract", "doi": "10.1001/jamanetworkopen.2026.48878"}, "n_results": 1}
+{"t": "2026-12-18T17:26:15", "cmd": "log", "args": {"cmd": "log", "file": "/tmp/claude-0/run4/log.json"}, "n_results": 241}
